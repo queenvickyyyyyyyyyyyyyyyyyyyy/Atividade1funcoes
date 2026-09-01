@@ -3,7 +3,7 @@
 function enviarComprovante(callback){
     console.log("Aguardando pagamento...");
     setTimeout(() => {
-        callback
+        callback()
     }, 3000)
 };
 
